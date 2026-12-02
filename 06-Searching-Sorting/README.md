@@ -8,3 +8,5 @@ This folder contains Data Structures and Algorithms lab programs based on Search
 03. Implement Insertion Sort. 
 04. Implement Merge Sort. 
 05. Implement Quick Sort.
+
+**Submitted by: **Poonam khare.
