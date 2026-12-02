@@ -14,3 +14,5 @@ This folder contains Data Structures and Algorithms lab programs based on Linked
 09. Count the number of nodes in a linked list. 
 10. Create and traverse a doubly linked list. 
 11. Implement a circular linked list. 
+
+**Submitted by: **Poonam khare.
