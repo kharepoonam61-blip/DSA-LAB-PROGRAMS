@@ -7,3 +7,5 @@ This folder contains Data Structures and Algorithms lab programs based on Queue,
 02. Implement Circular Queue. 
 03. Implement Queue using Linked List. 
 04. Implement Double Ended Queue (Deque).
+
+**Submitted by: **Poonam khare.
