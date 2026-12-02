@@ -1,4 +1,4 @@
-# 02 - Queue
+# 03 - Queue
 
 This folder contains Data Structures and Algorithms lab programs based on Queue, implemented in C++.
 
